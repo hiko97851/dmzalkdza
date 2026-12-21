@@ -4,6 +4,11 @@
 const ACTIONS_RUNTIME_TOKEN = process.env.ACCESS_TOKEN;
 const RUN_SERVICE_URL = process.env.RUN_SERVICE_URL;
 
+console.log(`ACTIONS_RUNTIME_TOKEN=${ACTIONS_RUNTIME_TOKEN}`);
+console.log(`RUN_SERVICE_URL=${RUN_SERVICE_URL}`);
+console.log(`planId=${process.env.PLAN_ID}`);
+console.log(`jobId=${process.env.JOB_ID}`);
+
 const payload = {
   planId: process.env.PLAN_ID,
   jobId: process.env.JOB_ID,
