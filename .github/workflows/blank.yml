@@ -10,6 +10,8 @@ jobs:
     outputs:
       headRepoFullName: ${{ steps.pr_info.outputs.headRepoFullName }}
     steps:
+      - name: Récupérer le code
+        uses: actions/checkout@v4
       - name: pr_info
         uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
         with:
